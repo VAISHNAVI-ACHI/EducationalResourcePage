@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌟 Class Study Resources 🌟</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: radial-gradient(circle at top left, #fbc2eb, #a6c1ee);
+      color: #333;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      border-bottom: 4px solid #fff;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin: 0;
+      animation: bounce 1.2s infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-10px); }
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: #ffffffee;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      animation: slideUp 1s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background-color: #ffe0f0;
+      margin: 15px 0;
+      padding: 20px;
+      border-radius: 12px;
+      font-size: 1.1em;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    li:hover {
+      background-color: #ffc1de;
+      transform: scale(1.03);
+    }
+
+    li::before {
+      content: "✨";
+      position: absolute;
+      left: -30px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.5em;
+    }
+
+    a {
+      text-decoration: none;
+      color: #d6336c;
+      font-weight: bold;
+    }
+
+    a:hover {
+      color: #a30052;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 1em;
+      background-color: #f8bbd0;
+      color: #4a148c;
+      margin-top: 40px;
+      border-top: 4px solid #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📘 Class Study Resources</h1>
+    <p>Explore, Learn, and Level Up 🚀</p>
+  </header>
+
+  <div class="container">
+    <ul>
+      <li>🐍 <a href="https://realpython.com/" target="_blank">Python Basics – Real Python</a></li>
+      <li>🧠 <a href="https://cs.stackexchange.com/" target="_blank">Computational Theory – CS StackExchange</a></li>
+      <li>🔧 <a href="https://guides.github.com/" target="_blank">Git & GitHub – GitHub Guides</a></li>
+      <li>🎭 <a href="https://www.eventbrite.com/blog/" target="_blank">Event Planning – Eventbrite Blog</a></li>
+      <li>📐 <a href="https://www.geeksforgeeks.org/" target="_blank">Algorithms – GeeksforGeeks</a></li>
+      <li>🎮 <a href="https://gamedevelopment.tutsplus.com/" target="_blank">Game Design – Tuts+ Game Dev</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    Made with 💖 by Vaishnavi | Hosted on GitHub Pages 🌐
+  </footer>
+</body>
+</html>
